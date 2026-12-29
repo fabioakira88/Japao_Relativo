@@ -79,6 +79,10 @@ section:not(.order) h2::after { transform: rotate(180deg) }
 h3 { font-size: 23px; letter-spacing: -.02em }
 h3::before { content: counter(passo, decimal-leading-zero); color: var(--copper); font-size: .82em; margin-right: 10px; font-variant-numeric: lining-nums }
 .steps p { line-height: 1.55; font-size: 15px }
+.payment-note { max-width: 78ch; margin: 36px auto 0; border-top: 1px solid var(--line); padding-top: 24px }
+.steps .payment-note p { max-width: none; text-align: center; text-wrap: balance }
+.payment-note p + p { margin-top: 10px }
+.payment-note p:first-child { color: var(--paper) }
 .category { position: relative; display: flex; flex-direction: column; align-items: start; gap: 10px; font: clamp(19px, 2vw, 26px)/1.15 var(--serif); background: #1c1c1d; box-shadow: inset 0 0 0 1px var(--line); border-radius: 9px; overflow: hidden; padding-bottom: 16px }
 .category:hover { box-shadow: inset 0 0 0 1px var(--copper) }
 .category span:nth-child(2) { padding-inline: 14px }
