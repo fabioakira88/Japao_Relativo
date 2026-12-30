@@ -16,8 +16,8 @@
   <meta property="og:image" content="https://japaorelativo.com/encomendas/japao-1536.webp">
   <meta property="og:image:alt" content="Ilustração de um gato da sorte, um daruma, um videogame e papelaria japonesa.">
   <link rel="icon" href="icone.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="estilo.css?v=2">
-  <script defer src="pedido.js"></script>
+  <link rel="stylesheet" href="estilo.css?v=3">
+  <script defer src="pedido.js?v=3"></script>
 </head>
 <body id="inicio">
   <a class="skip" href="#conteudo">Ir para o conteúdo</a>
@@ -108,7 +108,8 @@
           <p>Viu algo nos meus Reels? Conte qual é o item ou cole o link do vídeo. Se souber, inclua a cor, o tamanho e a quantidade.</p>
           <p>Você só paga depois de aprovar o orçamento.</p>
         </div>
-        <form action="mailto:k0smos@muse.ai" method="post" enctype="text/plain">
+        <form action="https://formsubmit.co/ajax/k0smos@muse.ai" method="post">
+          <input type="text" name="_honey" hidden tabindex="-1" autocomplete="off" aria-hidden="true">
           <div id="choice" class="wide" hidden>
             <span></span><button type="button" aria-label="Remover categoria">×</button>
           </div>
@@ -119,12 +120,12 @@
           <label>Cidade de entrega<input name="Cidade" autocomplete="address-level2" required maxlength="100" placeholder="Sua cidade"></label>
           <label>Estado<select name="Estado" autocomplete="address-level1" required><option value="">Selecione a UF</option><option>AC</option><option>AL</option><option>AP</option><option>AM</option><option>BA</option><option>CE</option><option>DF</option><option>ES</option><option>GO</option><option>MA</option><option>MT</option><option>MS</option><option>MG</option><option>PA</option><option>PB</option><option>PR</option><option>PE</option><option>PI</option><option>RJ</option><option>RN</option><option>RS</option><option>RO</option><option>RR</option><option>SC</option><option>SP</option><option>SE</option><option>TO</option></select></label>
           <label class="wide">Observações <span>(opcional)</span><textarea name="Observações" rows="2" maxlength="450" placeholder="Mais algum detalhe?"></textarea></label>
-          <p class="wide help">O botão abre seu aplicativo de e-mail. Revise a mensagem e toque em enviar para concluir o pedido.</p>
+          <p class="wide help" id="help">Para enviar pelo site, ative o JavaScript e recarregue a página. Você também pode escrever para k0smos@muse.ai.</p>
           <div class="wide actions">
-            <button type="submit" class="button">Abrir e-mail com pedido <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button>
+            <button type="submit" class="button" disabled><span>Enviar pedido</span> <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button>
             <button type="button" id="copy" hidden>Copiar pedido</button>
           </div>
-          <div class="wide feedback" role="status"></div>
+          <div class="wide feedback" role="status" aria-live="polite" aria-atomic="true" tabindex="-1"></div>
           <label class="wide" id="manual" hidden>Copie o texto e envie para k0smos@muse.ai<textarea readonly rows="8"></textarea></label>
         </form>
       </div>
